@@ -27,7 +27,7 @@ dependencies = [
   "scipy",
   "requests",
   "scikit-learn",
-  "DockQ",
+  "DockQ @ git+https://github.com/nrontsis/DockQ.git@ba4df5adaad7c77fd60851d0b7b05f2b77061ba2",
 ]
 
 [project.optional-dependencies]
